@@ -29,8 +29,8 @@ Overall score: **2.8 / 10**
 Lowest-scoring checks:
 
 - **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
 
 ## Source
 
@@ -55,12 +55,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 360d | 2025-12-05 | 1 | 6 | 2 | 2 | 3 | 11 |
-| last720d | 2024-12-10 | 2 | 8 | 2 | 3 | 9 | 16 |
+| 30d | 2026-11-02 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-06-05 | 0 | 0 | 1 | 1 | 1 | 0 |
+| 360d | 2025-12-07 | 1 | 6 | 2 | 2 | 3 | 11 |
+| last720d | 2024-12-12 | 2 | 8 | 2 | 3 | 9 | 16 |
 
 ## Release assets
 
@@ -72,6 +72,15 @@ Lowest-scoring checks:
 | [tickrs-v0.15.0-x86_64-pc-windows-msvc.zip](https://github.com/tarkah/tickrs/releases/download/v0.15.0/tickrs-v0.15.0-x86_64-pc-windows-msvc.zip) | 2.4 MiB | `native/win/x64` |
 | [tickrs-v0.15.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/tarkah/tickrs/releases/download/v0.15.0/tickrs-v0.15.0-x86_64-unknown-linux-gnu.tar.gz) | 4.5 MiB | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/tickrs). **12** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.15.0` | ✅ latest |
+| Nix unstable | `0.15.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for tickrs lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tickrs` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -81,4 +90,4 @@ Install metadata for tickrs lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T05:38:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T19:38:01Z._

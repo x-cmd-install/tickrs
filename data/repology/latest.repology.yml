@@ -1,3 +1,31 @@
+- repo: solus
+  srcname: tickrs
+  binname: tickrs-dbginfo
+  visiblename: tickrs-dbginfo
+  version: 0.15.0
+  origversion: null
+  status: newest
+  summary: Debug symbols for tickrs
+  maintainers:
+    - jared@jaredcervantes.com
+  licenses:
+    - MIT
+  categories:
+    - debug
+- repo: solus
+  srcname: tickrs
+  binname: tickrs
+  visiblename: tickrs
+  version: 0.15.0
+  origversion: null
+  status: newest
+  summary: Realtime ticker data in your terminal
+  maintainers:
+    - jared@jaredcervantes.com
+  licenses:
+    - MIT
+  categories:
+    - network.news
 - repo: arch
   subrepo: extra
   srcname: tickrs
@@ -26,7 +54,7 @@
   binname: tickrs
   visiblename: finance/tickrs
   version: 0.15.0
-  origversion: 0.15.0_8
+  origversion: 0.15.0_9
   status: newest
   summary: Realtime ticker data in your terminal
   maintainers:
@@ -164,31 +192,3 @@
   status: newest
   licenses:
     - MIT
-- repo: solus
-  srcname: tickrs
-  binname: tickrs
-  visiblename: tickrs
-  version: 0.15.0
-  origversion: null
-  status: newest
-  summary: Realtime ticker data in your terminal
-  maintainers:
-    - jared@jaredcervantes.com
-  licenses:
-    - MIT
-  categories:
-    - network.news
-- repo: solus
-  srcname: tickrs
-  binname: tickrs-dbginfo
-  visiblename: tickrs-dbginfo
-  version: 0.15.0
-  origversion: null
-  status: newest
-  summary: Debug symbols for tickrs
-  maintainers:
-    - jared@jaredcervantes.com
-  licenses:
-    - MIT
-  categories:
-    - debug

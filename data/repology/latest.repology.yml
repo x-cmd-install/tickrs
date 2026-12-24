@@ -1,3 +1,14 @@
+- repo: nix_stable_25_11
+  srcname: tickrs
+  visiblename: tickrs
+  version: 0.14.11
+  origversion: null
+  status: outdated
+  summary: Realtime ticker data in your terminal
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: tickrs
@@ -99,17 +110,6 @@
     - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: tickrs
-  visiblename: tickrs
-  version: 0.14.11
-  origversion: null
-  status: outdated
-  summary: Realtime ticker data in your terminal
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: tickrs
   visiblename: tickrs
@@ -192,3 +192,15 @@
     - MIT
   categories:
     - debug
+- repo: vaur
+  srcname: tickrs-git
+  binname: tickrs-git
+  visiblename: tickrs-git
+  version: 0.7.1
+  origversion: 0.7.1-1
+  status: rolling
+  summary: Realtime ticker data in your terminal
+  maintainers:
+    - fallback-mnt-vaur@repology
+  licenses:
+    - MIT

@@ -22,6 +22,16 @@ x install tickrs
 | Toml | 57 | 0 | 5 | 3 |
 | Markdown | 0 | 211 | 104 | 2 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **2.8 / 10**
+
+评分最低的几项:
+
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/tarkah/tickrs>
@@ -35,7 +45,7 @@ x install tickrs
 
 ## 流行度
 
-- **Star**: 1,719 · **Fork**: 97 · **开放 issue**: 81 · **贡献者**: 12
+- **Star**: 1,718 · **Fork**: 97 · **开放 issue**: 81 · **贡献者**: 12
 
 ## 累计统计
 
@@ -45,12 +55,12 @@ x install tickrs
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 0 | 0 | 1 | 1 | 0 | 0 |
-| 360d | 2026-01-03 | 0 | 5 | 2 | 2 | 2 | 6 |
-| last720d | 2025-01-08 | 2 | 8 | 2 | 3 | 8 | 16 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 0 | 0 | 1 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 0 | 0 | 1 | 1 | 0 | 0 |
+| 360d | 2026-01-04 | 0 | 5 | 2 | 2 | 2 | 6 |
+| last720d | 2025-01-09 | 2 | 8 | 2 | 3 | 8 | 16 |
 
 ## Release 资产
 
@@ -71,4 +81,4 @@ tickrs 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T05:32:48Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T04:31:55Z._
